@@ -1,9 +1,13 @@
+### Tools and Methodology
+The correlation matrix is achieved using [Seaborn](https://seaborn.pydata.org/) and [Matplotlib](https://matplotlib.org/) ([Pyplot](https://matplotlib.org/stable/tutorials/pyplot.html)). [Seaborn](https://seaborn.pydata.org/) is used to calculate and visualize the correlation matrix with a heatmap, where Pearson correlation coefficients are displayed and color-coded to indicate the strength and direction of relationships between variables. [Matplotlib](https://matplotlib.org/) is used for fine-tuning the layout and presentation, such as setting figure size and displaying the plot.
+
+
+### Visual Example
 [[images/screenshot_06.png]]
-Correlation matrix showing relationships among air quality parameters, with color-coded correlation coefficients.
+_Correlation matrix showing relationships among air quality parameters, with color-coded correlation coefficients._
 
-<br>
 
-## Overview of Each Element in the Correlation Matrix
+### Overview of Each Element in the Correlation Matrix
 **1. Diagonal Elements:**
 * The diagonal elements of the plot show the distribution of each variable.
 
