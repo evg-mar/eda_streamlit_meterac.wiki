@@ -14,3 +14,5 @@ _Time-series visualization of PM 2.5 and PM 10 over a selected timeframe._
 * **Aggregation Type:** The desired aggregation type can be selected from a dropdown menu.
 * **Y-Axis Variables:** Several variables are available to be displayed on the y-axis.
 * **Detailed Insights:** Hovering over any data point reveals additional details, including measurement values and the corresponding date and year of registration.
+
+[[images/screenshot_08.png]]
