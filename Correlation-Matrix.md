@@ -29,3 +29,5 @@ _Correlation matrix showing relationships among air quality parameters, with col
 * The size of the circles around correlation coefficients gives an additional visual cue for the magnitude of the correlation:
   * Larger circles represent stronger correlations;
   * Smaller circles represent weaker correlations.
+
+[[images/screenshot_07.png]]
